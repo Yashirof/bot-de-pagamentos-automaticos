@@ -1,0 +1,11 @@
+{
+  "name": "bot-de-pagamentos-automaticos",
+  "version": "3.0.0",
+  "description": "Loja no Discord com pagamento por Pix e entrega automática",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node src/index.js", "test": "node --test" },
+  "dependencies": { "discord.js": "^14.29.0", "mercadopago": "^3.7.0" }
+}
